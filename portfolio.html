@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - DNA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Modal Styles - No longer needed for Project 3 */
+        .modal {
+            display: none;  /* Hidden by default */
+            position: fixed;  /* Stay in place */
+            z-index: 1; /* Sit on top */
+            padding-top: 100px; /* Location of the box */
+            left: 0;
+            top: 0;
+            width: 100%; /* Full width */
+            height: 100%; /* Full height */
+            overflow: auto; /* Enable scroll if needed */
+            background-color: rgba(0,0,0,0.4); /* Black with opacity */
+        }
+
+        /* Modal Content */
+        .modal-content {
+            background-color: #fefefe;
+            margin: 5% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%;
+            max-width: 1000px;
+        }
+
+        /* Close Button */
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: black;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Flexbox container for images */
+        .modal-content .images {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 20px;  /* Add space between images and text */
+        }
+
+        /* Style for images */
+        .modal-content img {
+            width: 48%; /* Display images side by side, take up 48% of the space */
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Paragraph style */
+        .modal-content p {
+            font-size: 16px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        /* Flexbox container for videos */
+        .videos {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .video {
+            width: 48%;
+        }
+
+        .video video {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="logo">D's Portfolio <span>| IM22503</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME <i class="fas fa-home"></i></a></li>
+                <li><a href="biodata.html">MY BIODATA <i class="fas fa-user-circle"></i></a></li>
+                <li><a href="portfolio.html" class="active">MY PORTFOLIO <i class="fas fa-project-diagram"></i></a></li>
+                <li><a href="video.html">MY VIDEO <i class="fas fa-video"></i></a></li>
+                <li><a href="comments.html">COMMENTS <i class="fas fa-comment-dots"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2><span class="highlight">Project</span> Showcase</h2>
+        <p style="color: var(--text-light); margin-bottom: 40px;">Here you will find a selection of my key projects, assignments, and personal works demonstrating my development skills.</p>
+        
+        <div class="project-card">
+            <h3>Project 1: Mood and Atmosphere Through 3D Lighting</h3>
+            <img src="lighting.jpg" alt="Screenshot of E-Commerce Mockup">
+            <p><strong>Tools Used:</strong> Blender 3D Animation</p>
+            <p>This project involves the creation of 3D models and materials used to create a realistic and inviting space.</p>
+            
+            <!-- View Project Details button to trigger modal -->
+            <button id="viewProjectDetailsBtn" class="btn" style="background: var(--accent-color); color: var(--primary-gradient-start);">
+                View Project Details
+            </button>
+            
+            <a href="https://drive.google.com/uc?export=download&id=16m4hAvckZ2OKIRP-bzErszfwxytUWY6G"
+               class="btn"
+               style="background: var(--accent-color); color: var(--primary-gradient-start);">Download Blender File
+            </a>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2: Character Animation & Cinematic Camera Movement in 3D Environments</h3>
+            
+            <!-- Flexbox container to display two videos side by side -->
+            <div class="videos">
+                <!-- Video 1 -->
+                <div class="video">
+                    <h4>Video 1</h4>
+                    <video width="100%" controls>
+                        <source src="dancing.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video">
+                    <h4>Video 2</h4>
+                    <video width="100%" controls>
+                        <source src="shrek.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <p><strong>Tools Used:</strong> Blender 3D Animation</p>
+            <p>This animation focuses on creating 3D character animations with smooth movement and controlled camera motion.</p>
+
+            <!-- Add View Project Details button to trigger the modal -->
+            <button id="viewProjectDetailsBtnProject2" class="btn" style="background: var(--accent-color); color: var(--primary-gradient-start);">
+                View Project Details
+            </button>
+        </div>
+
+        <!-- New Project 3 (No Modal) -->
+        <div class="project-card">
+            <h3>Project 3: CREATING POSTER FOR MULTIMEDIA STUDENT</h3>
+            <img src="poster.jpg" alt="Screenshot of MM Project"> <!-- Screenshot of your AR project -->
+            <p><strong>Tools Used:</strong> Adobe Photoshop</p>
+            <p>In this project, I created a recruitment poster aimed at encouraging students to join the Multimedia program. The objective was to design an eye-catching and informative poster that effectively communicates the exciting opportunities and skills that students can gain by pursuing a degree in Multimedia Technology.</p>
+        </div>
+		
+		<!-- New Project 4 (No Modal) -->
+        <div class="project-card">
+            <h3>Project 4: RECREATE A WEBSITE</h3>
+            <img src="website.jpg" alt="Screenshot of MM Project"> <!-- Screenshot of your AR project -->
+            <p><strong>Tools Used:</strong> Adobe Photoshop</p>
+            <p>In this project, I was tasked with recreating a website for "Toronto Cupcake," which originally had several alignment and layout issues that negatively impacted the user experience. The original design was cluttered and visually unappealing, with inconsistent elements that made it difficult to navigate.</p>
+        </div>
+
+    <footer>
+        <p>&copy; 2025 DHIA SYARAFANA | IM22503 Portfolio Assignment</p>
+    </footer>
+    
+    <!-- Modal for Project 1 View -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModalBtn">&times;</span>
+            <h3>Project 1: Mood and Atmosphere Through 3D Lighting</h3>
+            <div class="images">
+                <!-- Two images inside the modal -->
+                <img src="lighting1.jpg" alt="Lighting Image 1">
+                <img src="lighting2.jpg" alt="Lighting Image 2">
+            </div>
+            <p>This project was entirely created by me from start to finish. I was responsible for the original concept, design, planning, and execution of every element shown. All creative decisions and visual details were completed independently without external assistance. This work represents my own ideas, skills, and effort throughout the full development process.</p>
+        </div>
+    </div>
+
+    <!-- Modal for Project 2 -->
+    <div id="projectModal2" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModalBtnProject2">&times;</span>
+            <h3>Project 2: Character Animation & Cinematic Camera Movement in 3D Environments</h3>
+            <div class="images">
+                <!-- Screenshot of Project 2 -->
+                <img src="dancing11.jpg" alt="Screenshot 1 of Project 2">
+                <img src="shrek22.jpg" alt="Screenshot 2 of Project 2">
+            </div>
+            <p>This animation, including the character movement, camera movement, and overall scene setup, was entirely created by me. I animated the character actions, controlled the camera angles and motion, arranged the environment to achieve the final visual result. Every aspect of the animation from movement timing to camera positioning was planned and executed by me as part of my creative and technical work.</p>
+        </div>
+    </div>
+
+    <script>
+        // Modal script for Project 1
+        var modal = document.getElementById("projectModal");
+        var btn = document.getElementById("viewProjectDetailsBtn");
+        var span = document.getElementById("closeModalBtn");
+        btn.onclick = function() {
+            modal.style.display = "block";
+        }
+        span.onclick = function() {
+            modal.style.display = "none";
+        }
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        // Modal script for Project 2
+        var modal2 = document.getElementById("projectModal2");
+        var btn2 = document.getElementById("viewProjectDetailsBtnProject2");
+        var span2 = document.getElementById("closeModalBtnProject2");
+        btn2.onclick = function() {
+            modal2.style.display = "block";
+        }
+        span2.onclick = function() {
+            modal2.style.display = "none";
+        }
+        window.onclick = function(event) {
+            if (event.target == modal2) {
+                modal2.style.display = "none";
+            }
+        }
+    </script>
+	</div>
+</body>
+</html>

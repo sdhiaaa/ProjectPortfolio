@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Comments - DHIA SYARAFANA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <div class="logo">DHIA's Portfolio <span>| IM22503</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME <i class="fas fa-home"></i></a></li>
+                <li><a href="biodata.html">MY BIODATA <i class="fas fa-user-circle"></i></a></li>
+                <li><a href="portfolio.html">MY PORTFOLIO <i class="fas fa-project-diagram"></i></a></li>
+                <li><a href="video.html">MY VIDEO <i class="fas fa-video"></i></a></li>
+                <li><a href="comments.html" class="active">COMMENTS <i class="fas fa-comment-dots"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="section" style="display: block;">
+            <h2 style="text-align: center; margin-bottom: 20px;"><span class="highlight">Get</span> In Touch</h2>
+            <p style="color: var(--text-light); text-align: center; margin-bottom: 40px;">I'd love to hear your feedback on my portfolio or discuss potential projects. Please fill out the form below!</p>
+
+            <form action="https://formspree.io/f/mgvgljly" method="POST" class="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" placeholder="E.g Dr. Faraha <3" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="_replyto" placeholder="you@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Feedback on Portfolio Design">
+                </div>
+                
+                <div class="form-group">
+                    <label for="comments">Comments/Message:</label>
+                    <textarea 
+                        id="comments" 
+                        name="message" 
+                        rows="5" 
+                        required 
+                        placeholder="Kindly leave your comment here. I'll be able to read your feedback directly as this is my own form!"
+                        
+                        pattern="[A-Za-z\s.,!?'-]+"
+                        title="Your message can only contain letters, spaces, and punctuation. Numbers are not allowed."
+                    ></textarea>
+                </div>
+                
+                <button type="submit" class="btn">Submit</button>
+            </form>
+
+            <p style="text-align: center; margin-top: 30px; color: var(--text-light);">
+                Alternatively, you can email me directly at: <a href="mailto:you@example.com" class="highlight">sdhiasyarafana@gmail.com</a>
+            </p>
+			
+			<section class="social-icons">
+    <a href="https://my.linkedin.com/in/dhia-480a0b296" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/sdhiaaa" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+    <a href="https://x.com/deehyyr?s=21" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
+</section>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 DHIA SYARAFANA | IM22503 Portfolio Assignment</p>
+    </footer>
+</body>
+</html>
